@@ -1,59 +1,65 @@
+/* 기본 폰트 */
 
-/* 나눔스퀘어 네오 폰트 */
+/* Regular (400) */
 @font-face {
-    font-family: 'NanumSquareNeo-Variable';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/NanumSquareNeo-Variable.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
-.nsNeo-regular {
-    font-family: 'NanumSquareNeo-Variable';
-    font-weight: 600;
-}
-
+/* Medium (500) */
 @font-face {
-    font-family: 'NanumSquareNeo-Variable';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/NanumSquareNeo-Variable.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
 }
 
-.nsNeo-bold {
-    font-family: 'NanumSquareNeo-Variable';
-    font-weight: 700;
-}
-
+/* SemiBold (600) */
 @font-face {
-    font-family: 'NanumSquareNeo-Variable';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/NanumSquareNeo-Variable.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
 }
 
-.nsNeo-extrabold {
-    font-family: 'NanumSquareNeo-Variable';
-    font-weight: 800;
-}
-
+/* Bold (700) */
 @font-face {
-    font-family: 'NanumSquareNeo-Variable';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_11-01@1.0/NanumSquareNeo-Variable.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
 }
 
-.nsNeo-heavy {
-    font-family: 'NanumSquareNeo-Variable';
-    font-weight: 900;
+/* ExtraBold (800) */
+@font-face {
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Black (900) */
+@font-face {
+  font-family: "Wanted Sans";
+  src: url("./WantedSans-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
 }
 
 /* 메인 영어 폰트 */
 @font-face {
-    font-family: 'Quentin';
-    src: url('/font/Quentin.otf') format('opentype');
+  font-family: "Quentin";
+  src: url("./Quentin.otf") format("opentype");
 }
 
 .Quentin {
-    font-family: 'Quentin'; 
+  font-family: "Quentin";
 }
